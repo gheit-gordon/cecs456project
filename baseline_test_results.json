@@ -1,0 +1,98 @@
+{
+  "test_images": 20000,
+  "fake_images": 10000,
+  "checkpoint_epoch": 5,
+  "threshold": 0.5,
+  "device": "cuda",
+  "torch_version": "2.11.0+cu128",
+  "jpeg_quality": 50,
+  "blur_radius_pixels": 1.0,
+  "conditions": {
+    "clean": {
+      "f1": 0.9343381060035167,
+      "roc_auc": 0.9820067949999999,
+      "confusion_matrix": [
+        [
+          9394,
+          606
+        ],
+        [
+          701,
+          9299
+        ]
+      ],
+      "clean_correct_now_wrong": 0,
+      "examples": []
+    },
+    "jpeg": {
+      "f1": 0.8903532857404357,
+      "roc_auc": 0.9691495200000002,
+      "confusion_matrix": [
+        [
+          7876,
+          2124
+        ],
+        [
+          272,
+          9728
+        ]
+      ],
+      "clean_correct_now_wrong": 1579,
+      "examples": [
+        {
+          "image": "archive/test/FAKE/111 (9).jpg",
+          "true_class": "FAKE",
+          "clean_fake_score": 0.560894787311554,
+          "modified_fake_score": 0.4779243767261505
+        },
+        {
+          "image": "archive/test/FAKE/127 (8).jpg",
+          "true_class": "FAKE",
+          "clean_fake_score": 0.7434899210929871,
+          "modified_fake_score": 0.45391955971717834
+        },
+        {
+          "image": "archive/test/FAKE/150 (6).jpg",
+          "true_class": "FAKE",
+          "clean_fake_score": 0.5180713534355164,
+          "modified_fake_score": 0.4308360815048218
+        }
+      ]
+    },
+    "blur": {
+      "f1": 0.47805021289091176,
+      "roc_auc": 0.7941033750000001,
+      "confusion_matrix": [
+        [
+          9634,
+          366
+        ],
+        [
+          6744,
+          3256
+        ]
+      ],
+      "clean_correct_now_wrong": 6362,
+      "examples": [
+        {
+          "image": "archive/test/FAKE/0 (10).jpg",
+          "true_class": "FAKE",
+          "clean_fake_score": 0.9995923638343811,
+          "modified_fake_score": 0.055493101477622986
+        },
+        {
+          "image": "archive/test/FAKE/0 (2).jpg",
+          "true_class": "FAKE",
+          "clean_fake_score": 0.9626711010932922,
+          "modified_fake_score": 0.2775372564792633
+        },
+        {
+          "image": "archive/test/FAKE/0 (5).jpg",
+          "true_class": "FAKE",
+          "clean_fake_score": 0.996435284614563,
+          "modified_fake_score": 0.4766847789287567
+        }
+      ]
+    }
+  }
+}
